@@ -141,6 +141,11 @@ Reference-style:
 ![alt text][logo]
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
+
+Size-changeable style:
+
+<img src="url" alt="alt text" width="whatever" height="whatever">
+
 ```
 Here's our logo (hover to see the title text):
 
